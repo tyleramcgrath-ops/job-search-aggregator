@@ -1,0 +1,55 @@
+@import 'tailwindcss';
+
+:root {
+  --background: rgb(255, 255, 255);
+  --foreground: rgb(10, 10, 10);
+  --card: rgb(255, 255, 255);
+  --card-foreground: rgb(10, 10, 10);
+  --primary: rgb(41, 41, 41);
+  --primary-foreground: rgb(250, 250, 250);
+  --secondary: rgb(245, 245, 245);
+  --secondary-foreground: rgb(64, 64, 64);
+  --muted-foreground: rgb(113, 113, 113);
+  --accent: rgb(245, 245, 245);
+  --destructive: rgb(231, 0, 11);
+  --border: rgb(229, 229, 229);
+  --ring: rgb(161, 161, 161);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: rgb(10, 10, 10);
+    --foreground: rgb(245, 245, 245);
+    --card: rgb(23, 23, 23);
+    --card-foreground: rgb(245, 245, 245);
+    --primary: rgb(230, 230, 230);
+    --primary-foreground: rgb(10, 10, 10);
+    --secondary: rgb(38, 38, 38);
+    --secondary-foreground: rgb(212, 212, 212);
+    --muted-foreground: rgb(163, 163, 163);
+    --accent: rgb(38, 38, 38);
+    --border: rgb(51, 51, 51);
+    --ring: rgb(115, 115, 115);
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
